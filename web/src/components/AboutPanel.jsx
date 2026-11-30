@@ -12,6 +12,16 @@ export default function AboutPanel() {
             </a>, a nivel de mesa electoral agregado a sección censal y municipio.
           </li>
           <li>
+            <b>Generales de 2026 (provisional):</b> escrutinio provisional al 100 % publicado por{" "}
+            <a className="text-sky-600 hover:underline" href="https://www.eldiario.es/politica/mapa-votaron-vecinos-29n-resultados-elecciones-generales-2026-calle-calle_1_13701304.html" target="_blank" rel="noreferrer">
+              elDiario.es
+            </a>{" "}
+            por municipio y sección censal, a la espera del fichero oficial del Ministerio. Validado con
+            2023: los datos de elDiario.es coinciden al voto con los oficiales en todos los municipios y
+            secciones. Cinco secciones creadas en 2026 (en Alcalà de Xivert, Almassora, Castelló, Moncofa
+            y Peníscola) no aparecen en el mapa porque la cartografía es la de 2023.
+          </li>
+          <li>
             <b>Autonómicas a Corts Valencianes (1987–2023):</b>{" "}
             <a className="text-sky-600 hover:underline" href="https://dadesobertes.gva.es" target="_blank" rel="noreferrer">
               Dades Obertes GVA

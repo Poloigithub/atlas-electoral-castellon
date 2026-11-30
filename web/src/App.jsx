@@ -57,7 +57,7 @@ export default function App() {
             Atlas electoral de Castelló
           </h1>
           <p className="text-sm text-slate-500">
-            Provincia de Castellón · municipales, autonómicas, generales y europeas · 1979–2024
+            Provincia de Castellón · municipales, autonómicas, generales y europeas · 1979–2026
           </p>
         </div>
         <nav className="flex flex-wrap gap-1 rounded-xl bg-slate-200/60 p-1">

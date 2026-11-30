@@ -374,5 +374,13 @@
   "year": 2024,
   "month": 6,
   "secciones": true
+ },
+ {
+  "id": "gen-202611",
+  "kind": "generales",
+  "label": "Generales",
+  "year": 2026,
+  "month": 11,
+  "secciones": true
  }
 ]

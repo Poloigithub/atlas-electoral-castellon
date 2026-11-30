@@ -50,7 +50,7 @@ RULES = [
     # Ciudadanos
     (r"^C'S$|^CS$|^C´S$|^CIUDADANOS", r"CIUDADANOS-PARTIDO DE LA CIUDADANIA", "cs"),
     # Coaliciones Compromís-Podemos / Sumar (antes que compromis/podemos)
-    (r"SUMAR", r"SUMAR", "sumar"),
+    (r"SUMAR|AMPLIO", r"SUMAR|FRENTE AMPLIO", "sumar"),
     (r"PODEM.*(COMPROM|MOMENT|VALENCIANA)|COMPROM.*PODEM", r"ES EL MOMENT|A LA VALENCIANA", "comp-pod"),
     # Podemos / IU confluencias estatales
     (r"PODEM|^UP-EUPV$|^UNIDES PODEM|^UNIDAS PODEM", None, "podemos"),
