@@ -3,3 +3,5 @@ web/dist/
 web/public/data/
 pipeline/raw/
 .DS_Store
+.venv/
+__pycache__/
