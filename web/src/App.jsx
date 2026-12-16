@@ -58,6 +58,10 @@ export default function App() {
           </h1>
           <p className="text-sm text-slate-500">
             Provincia de Castellón · municipales, autonómicas, generales y europeas · 1979–2026
+            {" · "}
+            <a className="font-medium text-sky-600 hover:underline" href="analisis-2026/index.html">
+              Análisis de las generales de 2026
+            </a>
           </p>
         </div>
         <nav className="flex flex-wrap gap-1 rounded-xl bg-slate-200/60 p-1">
