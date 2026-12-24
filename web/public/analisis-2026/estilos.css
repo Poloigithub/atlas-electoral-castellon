@@ -16,6 +16,11 @@
   --ter4: light-dark(#B95115, #CE6937); --ter5: light-dark(#8C3700, #E68E66); --ter6: light-dark(#5F2300, #F9BA9E);
   --azu1: light-dark(#B3DBF3, #003A55); --azu2: light-dark(#80BDE2, #02567B); --azu3: light-dark(#4F9FCC, #0274A4);
   --azu4: light-dark(#147EAE, #3B93C2); --azu5: light-dark(#005C84, #6CB1DA); --azu6: light-dark(#003D59, #A4D2EF);
+  /* verde para los mapas de Vox: mismos pasos de luminosidad que la terracota, con el tono del verde de la paleta */
+  --ver1: light-dark(#9BE7CA, #024030); --ver2: light-dark(#7BC6AA, #045F48); --ver3: light-dark(#3AAC89, #057F61);
+  --ver4: light-dark(#078969, #299F7D); --ver5: light-dark(#03644C, #50BF9B); --ver6: light-dark(#034332, #92DDC1);
+  /* partidos: cada uno, el tono de la paleta más cercano al suyo */
+  --vox: light-dark(#389B7C, #4AA782); --pp: var(--d3); --psoe: light-dark(#8A3655, #9B446D); --compromis: var(--d2); --salf: var(--d4);
   /* tipos de barrio: obreros en dos violetas, clase media en ocre, acomodados en azul y el resto en grises */
   --b-prec: light-dark(#533FA8, #A298FD); --b-asal: light-dark(#9082F2, #6953CB);
   --b-media: var(--d4); --b-acom: var(--d3);
@@ -168,3 +173,8 @@ main .nota, main .nota-metodo, main .mapa-ayuda { max-width: 47em; }
   nav.indice div { flex-wrap: wrap; gap: 0 18px; padding-block: 7px; overflow: visible; }
   nav.indice a { line-height: 28px; }
 }
+
+/* color de cada partido: en una marca, nunca en el texto */
+.p-vox { --p: var(--vox); } .p-pp { --p: var(--pp); } .p-psoe { --p: var(--psoe); } .p-compromis { --p: var(--compromis); } .p-salf { --p: var(--salf); }
+td > .partido::before { content: ""; display: inline-block; width: 11px; height: 11px; margin-right: 8px; background: var(--p); }
+.cifras li.partido { border-color: var(--p); border-top-width: 4px; padding-top: 10px; }

@@ -17,7 +17,7 @@
 <meta name="twitter:site" content="@polo__i">
 <meta name="twitter:image" content="https://poloigithub.github.io/atlas-electoral-castellon/analisis-2026/compartir.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="estilos.css?v=2">
+<link rel="stylesheet" href="estilos.css?v=3">
 <script>try{const t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -41,7 +41,7 @@
 <p class="sub">Provincia de Castellón, por municipio y por barrio. Resultados provisionales, en % sobre voto válido y puntos de cambio respecto a 2023</p>
 <ul class="cifras">
   <li><b>80,97 %</b>participación, +7,1 puntos (la 4.ª más alta en unas generales)</li>
-  <li><b>20,4 %</b>Vox, +4,5 puntos: su mejor resultado en Castellón</li>
+  <li class="partido p-vox"><b>20,4 %</b>Vox, +4,5 puntos: su mejor resultado en Castellón</li>
   <li><b>2 · 2 · 1</b>escaños de PP, PSOE y Vox, igual que en 2023</li>
   <li class="clave"><b>−14,5</b>margen de la izquierda sobre derecha y centro (−3,6 en 2023)</li>
 </ul>
@@ -82,11 +82,11 @@
 <thead><tr><th>% sobre voto válido</th><th>Provincia 2026</th><th>Cambio</th><th>Castelló 2026</th><th>Cambio</th></tr></thead>
 <tbody>
 <tr><td>Participación</td><td>80,97 %</td><td>+7,11</td><td>80,50 %</td><td>+7,51</td></tr>
-<tr><td>PP</td><td>33,75 %</td><td>−1,49</td><td>34,93 %</td><td>−0,38</td></tr>
-<tr><td>PSOE</td><td>29,59 %</td><td>−3,02</td><td>28,96 %</td><td>−2,97</td></tr>
-<tr><td>Vox</td><td>20,37 %</td><td>+4,46</td><td>18,96 %</td><td>+3,61</td></tr>
-<tr><td>Compromís-FV (frente a Sumar en 2023)</td><td>11,56 %</td><td>−2,74</td><td>12,42 %</td><td>−2,89</td></tr>
-<tr><td>SALF</td><td>2,09 %</td><td>nuevo</td><td>1,90 %</td><td>nuevo</td></tr>
+<tr><td><span class="partido p-pp">PP</span></td><td>33,75 %</td><td>−1,49</td><td>34,93 %</td><td>−0,38</td></tr>
+<tr><td><span class="partido p-psoe">PSOE</span></td><td>29,59 %</td><td>−3,02</td><td>28,96 %</td><td>−2,97</td></tr>
+<tr><td><span class="partido p-vox">Vox</span></td><td>20,37 %</td><td>+4,46</td><td>18,96 %</td><td>+3,61</td></tr>
+<tr><td><span class="partido p-compromis">Compromís-FV (frente a Sumar en 2023)</span></td><td>11,56 %</td><td>−2,74</td><td>12,42 %</td><td>−2,89</td></tr>
+<tr><td><span class="partido p-salf">SALF</span></td><td>2,09 %</td><td>nuevo</td><td>1,90 %</td><td>nuevo</td></tr>
 <tr class="total"><td>Izquierda / derecha y centro</td><td>41,8 / 56,3</td><td></td><td>42,0 / 55,9</td><td></td></tr>
 <tr class="total"><td>Margen de la izquierda</td><td>−14,5</td><td>−10,9</td><td>−13,8</td><td>−11,1</td></tr>
 </tbody></table></div>
@@ -357,10 +357,10 @@
 <h2>Casi 1 de cada 4 electores sigue sin votar en los barrios obreros precarios</h2>
 <p class="entradilla">En los barrios obreros precarios la abstención bajó del 32,7 % al 23,8 % del censo, pero sigue sin votar casi 1 de cada 4 electores, frente a 1 de cada 6 en los acomodados.</p>
 <ul class="cifras">
-  <li><b>25,7 %</b>PSOE, sobre el censo, en los barrios obreros precarios</li>
+  <li class="partido p-psoe"><b>25,7 %</b>PSOE, sobre el censo, en los barrios obreros precarios</li>
   <li class="clave"><b>23,8 %</b>abstención: sería la segunda fuerza, casi empatada con el PSOE</li>
-  <li><b>21,9 %</b>PP, sobre el censo</li>
-  <li><b>16,3 %</b>Vox, sobre el censo</li>
+  <li class="partido p-pp"><b>21,9 %</b>PP, sobre el censo</li>
+  <li class="partido p-vox"><b>16,3 %</b>Vox, sobre el censo</li>
 </ul>
 <p>Los jóvenes son los que menos votan: según la encuesta, solo el 60 % de los de 18 a 24 años está seguro de hacerlo, frente al 87 % de los mayores de 65.</p>
 
@@ -370,8 +370,8 @@
 <tbody>
 <tr><td>Clase media baja y baja</td><td><b>33,7 %</b></td><td>25,8 %</td><td>23,8 %</td><td>25,6 %</td></tr>
 <tr class="resalta"><td>Indecisos</td><td>35,6 %</td><td>27,7 %</td><td>35,2 %</td><td>23,6 %</td></tr>
-<tr><td>Votantes de Vox</td><td>20,5 %</td><td><b>53,0 %</b></td><td>25,8 %</td><td>9,5 %</td></tr>
-<tr><td>Votantes del PSOE</td><td>40,9 %</td><td>13,4 %</td><td>22,6 %</td><td><b>43,4 %</b></td></tr>
+<tr><td><span class="partido p-vox">Votantes de Vox</span></td><td>20,5 %</td><td><b>53,0 %</b></td><td>25,8 %</td><td>9,5 %</td></tr>
+<tr><td><span class="partido p-psoe">Votantes del PSOE</span></td><td>40,9 %</td><td>13,4 %</td><td>22,6 %</td><td><b>43,4 %</b></td></tr>
 </tbody></table></div>
 <ul class="claves">
   <li><b>La vivienda es lo primero para todas las clases</b>, y la clase baja es la que menos menciona la inmigración.</li>
@@ -448,8 +448,8 @@
   <p>Resultados por sección de todas las elecciones desde 1979 en el <a href="../">atlas electoral de Castelló</a>.</p>
 </footer>
 
-<script src="datos.js?v=2"></script>
-<script src="graficos.js?v=2"></script>
+<script src="datos.js?v=3"></script>
+<script src="graficos.js?v=3"></script>
 <script>
 (function () {
   const n = P.num, s = P.signo, pc = (v, d = 1) => n(v, d) + " %", $ = (id) => document.getElementById(id);
@@ -467,11 +467,11 @@
   $("tema").onclick = () => { raiz.dataset.theme = oscuro() ? "light" : "dark"; try { localStorage.setItem("tema", raiz.dataset.theme); } catch (e) {} rotulo(); };
   medio.addEventListener("change", rotulo); rotulo();
 
-  // 1. mapa municipal: terracota para el voto a la derecha, azul para la participación
+  // 1. mapa municipal: terracota para el giro a la derecha, verde para Vox, azul para la participación
   const VARM = {
     giro: { f: (m) => m.m23 - m.m26, pal: "ter", bajo: "no gira a la derecha", etq: "Giro a la derecha", fmt: (v) => s(v) + " puntos" },
-    vox: { f: (m) => m.v26, pal: "ter", etq: "Vox 2026", fmt: (v) => pc(v) },
-    dvox: { f: (m) => m.v26 - m.v23, pal: "ter", bajo: "no sube", etq: "Subida de Vox", fmt: (v) => s(v) + " puntos" },
+    vox: { f: (m) => m.v26, pal: "ver", etq: "Vox 2026", fmt: (v) => pc(v) },
+    dvox: { f: (m) => m.v26 - m.v23, pal: "ver", bajo: "no sube", etq: "Subida de Vox", fmt: (v) => s(v) + " puntos" },
     dpart: { f: (m) => m.p26 - m.p23, pal: "azu", bajo: "no sube", etq: "Subida de la participación", fmt: (v) => s(v) + " puntos" },
   };
   let varM = "giro";
@@ -506,7 +506,7 @@
     "Residencial nueva de costa": { color: "var(--b-costa)", etq: "Residencial nueva de costa" },
     "Mixta / rural": { color: "var(--b-mixta)", etq: "Mixta / rural" },
   };
-  const VARS = { dv: { pal: "ter", bajo: "no sube", etq: "subida de Vox" }, dp: { pal: "azu", bajo: "no sube", etq: "subida de la participación" }, ab: { pal: "azu", etq: "abstención en 2026" } };
+  const VARS = { dv: { pal: "ver", bajo: "no sube", etq: "subida de Vox" }, dp: { pal: "azu", bajo: "no sube", etq: "subida de la participación" }, ab: { pal: "azu", etq: "abstención en 2026" } };
   const S = D.secciones, ENC = Object.fromEntries(D.encuadres.map((e) => [e.c, e]));
   let ciudad = "040", varS = "t";
   $("b-ciudad").innerHTML = D.encuadres.map((e) => `<button type="button" data-v="${e.c}" aria-pressed="${e.c === ciudad}">${e.n}</button>`).join("");
@@ -553,7 +553,8 @@
   // 10. trasvases
   const TR = [["Desde la abstención", 3.37, 2.72, 4.31], ["Desde el PP", 1.90, 1.15, 2.71], ["Electores nuevos", 0.52, 0.26, 0.81],
     ["Desde el PSOE", 0.39, 0, 1.2], ["Desde otros, blanco y nulo", 0.34, 0.18, 0.55], ["Desde Sumar", 0.14, 0, 0.88]];
-  P.figura("g-trasvases", P.barras(TR.map(([t, v, a, b]) => ({ etq: t, v, ic: [a, b],
+  const COL = { "Desde la abstención": "var(--soft)", "Desde el PP": "var(--pp)", "Desde el PSOE": "var(--psoe)", "Desde Sumar": "var(--compromis)" };
+  P.figura("g-trasvases", P.barras(TR.map(([t, v, a, b]) => ({ etq: t, v, ic: [a, b], color: COL[t],
     tip: `<b>${t} a Vox</b><br>${n(v, 2)} votos por cada 100 electores<br>Intervalo al 90 %: ${n(a)}–${n(b)}` })),
     { fmt: (v) => n(v), margen: 210, etiqueta: "Votos que gana Vox en los barrios obreros por cada 100 electores, según su origen" }),
     () => [["Origen del voto a Vox", "Por cada 100 electores", "Intervalo al 90 %"], TR.map(([t, v, a, b]) => [t, n(v, 2), `${n(a, 2)}–${n(b, 2)}`])]);
@@ -561,7 +562,7 @@
   // 11. razones del voto a Vox
   const RZ = [["Sus propuestas", 51.0], ["Echar a Sánchez", 40.2], ["Más peso de Vox en el Gobierno", 31.0], ["El PP es una derecha cobarde", 18.3],
     ["Le gusta su líder", 14.9], ["El menos malo", 5.1], ["Siempre le vota", 4.4]];
-  P.figura("g-razones", P.barras(RZ.map(([t, v]) => ({ etq: t, v })), { fmt: (v) => pc(v), margen: 250, etiqueta: "Razones para votar a Vox, en porcentaje de sus votantes" }),
+  P.figura("g-razones", P.barras(RZ.map(([t, v], i) => ({ etq: t, v, color: i ? null : "var(--vox)" })), { fmt: (v) => pc(v), margen: 250, etiqueta: "Razones para votar a Vox, en porcentaje de sus votantes" }),
     () => [["Razón", "% de votantes de Vox"], RZ.map(([t, v]) => [t, pc(v)])]);
 
   // al entrar con un ancla, volver a situarla cuando ya están pintados los gráficos

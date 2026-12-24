@@ -89,7 +89,7 @@
       const y = i * f + (movil ? 24 : 9), h = 28, m = y + h / 2, fin = X(d.ic ? d.ic[1] : d.v);
       return `<g data-i="${i}"><rect x="0" y="${i * f}" width="${W}" height="${f}" fill="transparent"/>` +
         (movil ? txt(0, y - 7, d.etq, i === 0 ? "fuerte" : "") : txt(l - 12, m + 5, d.etq, i === 0 ? "fuerte" : "", "end")) +
-        `<rect x="${l}" y="${y}" width="${Math.max(1, X(d.v) - l)}" height="${h}" fill="var(--${i === 0 ? "d1" : "ctx"})"/>` +
+        `<rect x="${l}" y="${y}" width="${Math.max(1, X(d.v) - l)}" height="${h}" fill="${d.color || `var(--${i === 0 ? "d1" : "ctx"})`}"/>` +
         (d.ic ? `<path d="M${X(d.ic[0])} ${m}H${fin}M${X(d.ic[0])} ${m - 5}v10M${fin} ${m - 5}v10" stroke="var(--ink)" stroke-width="1.5" fill="none"/>` : "") +
         txt(fin + 9, m + 5, o.fmt(d.v), "v") + "</g>";
     }).join("") + (movil ? "" : `<line x1="${l}" x2="${l}" y1="0" y2="${H}" stroke="var(--ink)" stroke-width="1.5"/>`);
@@ -137,7 +137,7 @@
     avisos(svg(g, W, H, s, o.etiqueta), (i) => pts[i].tip);
   };
 
-  /* o: {geo, codigos, vb, valor(c), tip(c), paleta: "ter" | "azu", escala, bajo, fmt} o {categorias: {valor: {color, etq}}}
+  /* o: {geo, codigos, vb, valor(c), tip(c), paleta: "ter" | "azu" | "ver", escala, bajo, fmt} o {categorias: {valor: {color, etq}}}
    * Seis clases por cuantiles. Con o.bajo, los valores de cero o menos van en gris y no entran en los cuantiles. */
   let vista = {};
   const mapa = (id, opciones) => (g, W) => {
