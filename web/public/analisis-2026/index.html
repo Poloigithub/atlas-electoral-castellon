@@ -3,42 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light only">
 <title>Generales de 2026 en Castellón: votó más gente y ganó la derecha</title>
 <meta name="description" content="Análisis de las elecciones generales del 29 de noviembre de 2026 en la provincia de Castellón, por municipio y por barrio: participación, clase obrera, cinturón azulejero, edad, vivienda, inmigración y trasvases de voto.">
-<link rel="stylesheet" href="estilos.css">
-<style>
-  table.datos td.r { color: #13845c; font-weight: 600; } table.datos td.i { color: #b37a00; }
-  table.datos td.x { color: var(--texto-2); }
-  tr.resalta td { background: var(--fondo-2); font-weight: 600; }
-  .mapa-cont { max-width: 620px; }
-  .botones + .botones { margin-top: -4px; }
-</style>
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://poloigithub.github.io/atlas-electoral-castellon/analisis-2026/">
+<meta property="og:title" content="Generales de 2026 en Castellón: votó más gente y ganó la derecha">
+<meta property="og:description" content="El voto de izquierda aguantó casi entero. Lo que cambió el resultado fue la gente de barrios obreros que no votaba y fue a votar.">
+<meta property="og:image" content="https://poloigithub.github.io/atlas-electoral-castellon/analisis-2026/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@polo__i">
+<meta name="twitter:image" content="https://poloigithub.github.io/atlas-electoral-castellon/analisis-2026/compartir.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css?v=2">
+<script>try{const t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
-<nav class="paginas">
+<nav class="barra" aria-label="Páginas">
   <a class="marca" href="../">Elecciones en Castelló</a>
   <a href="../">Atlas 1979–2026</a>
   <a href="./" aria-current="page">Análisis de las generales de 2026</a>
+  <button type="button" id="tema">Ver en oscuro</button>
 </nav>
-<nav class="indice">
+<nav class="indice" aria-label="Secciones"><div>
   <a href="#resultados">1 Resultados</a><a href="#participacion">2 Participación</a><a href="#barrios">3 Barrios</a>
   <a href="#obreros">4 Barrios obreros</a><a href="#cinturon">5 Cinturón azulejero</a><a href="#edad">6 Edad</a>
   <a href="#factores">7 Qué influye</a><a href="#vivienda">8 Vivienda</a><a href="#inmigracion">9 Inmigración</a>
   <a href="#trasvases">10 Trasvases</a><a href="#encuesta">11 Encuesta</a><a href="#abstencion">12 Quién no vota</a>
   <a href="#metodo">Método</a><a class="destacado" href="#conclusiones">Conclusiones</a>
-</nav>
+</div></nav>
 <main>
-<p class="cabecera">Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · usando Claude Opus 5.5 · análisis del 30 de noviembre de 2026, publicado el 16 de diciembre · <a href="https://github.com/Poloigithub/atlas-electoral-castellon">código y datos</a></p>
+<header class="portada">
+<p class="ante">Análisis // Generales del 29-N de 2026</p>
 <h1>Generales de 2026 en Castellón: votó más gente y ganó la derecha</h1>
+<p class="sub">Provincia de Castellón, por municipio y por barrio. Resultados provisionales, en % sobre voto válido y puntos de cambio respecto a 2023</p>
+<ul class="cifras">
+  <li><b>80,97 %</b>participación, +7,1 puntos (la 4.ª más alta en unas generales)</li>
+  <li><b>20,4 %</b>Vox, +4,5 puntos: su mejor resultado en Castellón</li>
+  <li><b>2 · 2 · 1</b>escaños de PP, PSOE y Vox, igual que en 2023</li>
+  <li class="clave"><b>−14,5</b>margen de la izquierda sobre derecha y centro (−3,6 en 2023)</li>
+</ul>
+<div class="firma"><a href="https://poloi.substack.com/">poloi.substack.com</a><a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky <b>@poloi</b></a><a href="https://x.com/polo__i">X <b>@polo__i</b></a></div>
+<p class="cabecera">Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · usando Claude Opus 5.5 · análisis del 30 de noviembre de 2026, publicado el 16 de diciembre · <a href="https://github.com/Poloigithub/atlas-electoral-castellon">código y datos</a></p>
+</header>
+<div class="resumen">
 <p>El 29 de noviembre votó en la provincia un <b>81 %</b> del censo, 7 puntos más que en 2023, y aun así el voto giró unos <b>11 puntos hacia la derecha</b>. En las generales anteriores solía pasar lo contrario. Esta página mira dónde y entre quién cambió el voto, municipio a municipio y en las <b>444 secciones censales</b> de la provincia, cruzando los resultados con datos del INE, del Ministerio de Vivienda y de la encuesta preelectoral de 40dB.</p>
 <p>La respuesta corta: <b>el voto de izquierda aguantó casi entero</b>. Lo que cambió el resultado fue que mucha gente de barrios obreros que no votaba fue a votar, y lo hizo sobre todo por la derecha.</p>
 
-<p class="claves-etq">Qué pasó</p>
+<p class="ante">Qué pasó</p>
 <ul class="claves">
   <li><b>Más participación y giro a la derecha</b>. El margen de la izquierda pasa de −3,6 a <b>−14,5 puntos</b> y Vox llega al <b>20,4 %</b>, su mejor resultado en Castellón. Una quinta parte del giro es el voto a SALF, que se presentaba por primera vez.</li>
 </ul>
-<p class="claves-etq">Dónde</p>
+<p class="ante">Dónde</p>
 <ul class="claves">
   <li><b>La participación subió más en los barrios obreros</b> (+8,5 puntos) que en los acomodados (+6,2). No se movilizaron más los barrios ricos.</li>
   <li><b>En esos barrios la izquierda casi no pierde votos</b> (−0,7 puntos del censo) <b>y la derecha se queda con casi todo el voto nuevo</b> (+8,5). Los barrios obreros, los últimos donde ganaba la izquierda, pasan a perder por 8–11 puntos.</li>
@@ -46,24 +64,21 @@
   <li><b>Los barrios jóvenes dejan de ser los más de izquierda</b>. Que detrás estén sobre todo hombres jóvenes es un indicio de la encuesta.</li>
   <li><b>No es la inmigración, ni su origen</b>. Vox no sube más donde hay más población extranjera ni cerca de ella. <b>La vivienda pesa por el esfuerzo</b>: donde el alquiler se come más renta, más crece la derecha en conjunto.</li>
 </ul>
-<p class="claves-etq">Quién y por qué</p>
+<p class="ante">Quién y por qué</p>
 <ul class="claves">
   <li><b>No hubo fuga de la izquierda a Vox</b>. En los barrios obreros, Vox gana sobre todo antiguos abstencionistas (3,4 de cada 100 electores) y votantes del PP (1,9); del PSOE, unos 0,4.</li>
   <li><b>Aún no vota 1 de cada 4</b> electores de los barrios obreros precarios, y los indecisos ponen por delante la vivienda y el empleo, no la inmigración.</li>
 </ul>
 <p class="nota-metodo"><b>Cautela general:</b> casi todo el análisis es por barrio, no por persona. Que un barrio vote algo no dice qué votó cada vecino, y las relaciones son asociaciones, no causas demostradas. Los datos de 2026 son el escrutinio provisional (ver <a href="#metodo">Método</a>).</p>
 
+</div>
+
 <header class="bloque" id="bloque-1"><span class="bloque-num">Bloque 1</span><span class="bloque-tit">Qué pasó</span></header>
 
 <section id="resultados">
-<h2><span class="num">1</span>Resultados</h2>
-<div class="cifras">
-  <div class="cifra"><b>80,97 %</b><span>participación, +7,1 puntos (la 4.ª más alta en unas generales)</span></div>
-  <div class="cifra"><b>20,4 %</b><span>Vox, +4,5 puntos: su mejor resultado en Castellón</span></div>
-  <div class="cifra"><b>−14,5</b><span>margen de la izquierda sobre derecha y centro (−3,6 en 2023)</span></div>
-  <div class="cifra"><b>2 · 2 · 1</b><span>escaños de PP, PSOE y Vox, igual que en 2023</span></div>
-</div>
-<div class="tabla-scroll"><table class="datos">
+<p class="ante">1 // Resultados</p>
+<h2>El PP es el más votado, Vox es quien más sube y los escaños no cambian</h2>
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>% sobre voto válido</th><th>Provincia 2026</th><th>Cambio</th><th>Castelló 2026</th><th>Cambio</th></tr></thead>
 <tbody>
 <tr><td>Participación</td><td>80,97 %</td><td>+7,11</td><td>80,50 %</td><td>+7,51</td></tr>
@@ -77,22 +92,25 @@
 </tbody></table></div>
 <p class="nota">Vila-real y la Vall d'Uixó pasan del PSOE al PP como partido más votado; Benicarló y Orpesa, del PP al PSOE. En la capital es la segunda participación más alta en unas generales, tras 1982.</p>
 
-<p class="titulo-graf">El voto, municipio a municipio</p>
+<h3>El voto, municipio a municipio</h3>
 <div class="botones" id="b-mun">
   <button type="button" data-v="giro" aria-pressed="true">Giro a la derecha</button>
   <button type="button" data-v="vox">Vox 2026</button>
   <button type="button" data-v="dvox">Subida de Vox</button>
   <button type="button" data-v="dpart">Subida de la participación</button>
 </div>
-<div class="grafico mapa-cont" id="g-mun"></div>
-<p class="mapa-ayuda">Pasa el ratón o toca un municipio para ver el dato. Zoom con los botones, doble clic o Ctrl + rueda.</p>
-<p class="nota">Giro a la derecha: cuántos puntos empeora el margen de la izquierda (izquierda menos derecha y centro, sobre voto válido) entre 2023 y 2026. Colores por cuantiles: más oscuro, valor más alto.</p>
+<div class="grafico" id="g-mun"></div>
+<p class="mapa-ayuda">Pasa el ratón o toca un municipio para ver el dato. Zoom con los botones, doble clic o Ctrl + rueda. En «Tabla» están los 135 municipios.</p>
+<p class="fuente">Fuente: Ministerio del Interior; 2026, escrutinio provisional publicado por elDiario.es. Porcentajes sobre voto válido; participación sobre el censo</p>
+<p class="nota">Giro a la derecha: cuántos puntos empeora el margen de la izquierda (izquierda menos derecha y centro, sobre voto válido) entre 2023 y 2026. Colores por cuantiles: cuanto más intenso, más alto el valor; en gris, los municipios donde no sube.</p>
 </section>
 
 <section id="participacion">
-<h2><span class="num">2</span>Más participación, y aun así a la derecha</h2>
+<p class="ante">2 // Participación</p>
+<h2>Más participación, y aun así a la derecha</h2>
 <p class="entradilla">En las generales de Castellón, cuando la participación subía respecto a la elección anterior, el voto solía ir hacia la izquierda. 2026 rompe esa regla.</p>
 <div class="grafico" id="g-generales"></div>
+<p class="fuente">Fuente: Ministerio del Interior; 2026, escrutinio provisional publicado por elDiario.es. Provincia de Castellón, 1979–2026</p>
 <p class="nota">Cada punto es una elección general en la provincia, comparada con la anterior. Hacia la derecha del gráfico, más participación; hacia arriba, el voto se mueve a la izquierda.</p>
 <ul class="claves">
   <li>Hasta 2023, cuando subió la participación (6 veces), el voto fue a la izquierda en 4: 1982, 2004, 2015 y abril de 2019. En 2023 subió poco (+1,8) y el voto fue algo a la derecha.</li>
@@ -104,9 +122,10 @@
 <header class="bloque" id="bloque-2"><span class="bloque-num">Bloque 2</span><span class="bloque-tit">Dónde</span></header>
 
 <section id="barrios">
-<h2><span class="num">3</span>Siete tipos de barrio</h2>
+<p class="ante">3 // Siete tipos de barrio</p>
+<h2>Casi un tercio de la población vive en barrios obreros</h2>
 <p class="entradilla">Para ver quién se movió, cada sección censal se clasifica con datos del INE de 2024: renta, fuentes de ingresos, pobreza, estudios, paro, edad, población extranjera, crecimiento y distancia a la costa.</p>
-<div class="tabla-scroll"><table class="datos">
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Tipo de barrio</th><th>Secciones</th><th>Población</th><th>Renta por unidad de consumo</th><th>% estudios básicos</th><th>% ocupados en la industria</th></tr></thead>
 <tbody>
 <tr><td><b>Obrera precaria con inmigración</b></td><td>78</td><td>126.355</td><td>17.634 €</td><td>58,3</td><td>17,1</td></tr>
@@ -132,7 +151,7 @@
 </details>
 <p>Los dos tipos obreros suman <b>121 secciones y 194.000 habitantes</b>, el 31 % de la población.</p>
 
-<p class="titulo-graf">Los barrios de las ciudades de la Plana y el norte</p>
+<h3>Los barrios de las ciudades de la Plana y el norte</h3>
 <div class="botones" id="b-ciudad"></div>
 <div class="botones" id="b-var">
   <button type="button" data-v="t" aria-pressed="true">Tipo de barrio</button>
@@ -140,15 +159,18 @@
   <button type="button" data-v="dp">Subida de la participación</button>
   <button type="button" data-v="ab">Abstención 2026</button>
 </div>
-<div class="grafico mapa-cont" id="g-ciudad"></div>
+<div class="grafico" id="g-ciudad"></div>
 <p class="mapa-ayuda">Toca una sección para ver su tipo y sus datos. Las 5 secciones creadas en 2026 se cuentan dentro de su sección de origen.</p>
+<p class="fuente">Fuente: Ministerio del Interior; 2026, escrutinio provisional publicado por elDiario.es; INE, Atlas de Distribución de Renta y Censo anual, 2024</p>
 </section>
 
 <section id="obreros">
-<h2><span class="num">4</span>Los barrios obreros: más participación, y casi toda a la derecha</h2>
+<p class="ante">4 // Barrios obreros</p>
+<h2>Los barrios obreros: más participación, y casi toda a la derecha</h2>
 <p class="entradilla">Medir los cambios sobre el censo, y no sobre el voto, permite ver quién se movilizó: cuántos votos gana o pierde cada bloque por cada 100 electores.</p>
 <div class="grafico" id="g-descomp"></div>
-<div class="tabla-scroll"><table class="datos">
+<p class="fuente">Fuente: Ministerio del Interior; 2026, escrutinio provisional publicado por elDiario.es; INE 2024 para el tipo de barrio</p>
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Cambio 2023 → 2026, en puntos del censo</th><th>Participación</th><th>Izquierda</th><th>Derecha y centro</th></tr></thead>
 <tbody>
 <tr class="resalta"><td>Obrera precaria con inmigración</td><td>+8,9</td><td>+0,1</td><td>+8,2</td></tr>
@@ -167,6 +189,7 @@
 
 <h3>Dejan de ser de izquierda</h3>
 <div class="grafico" id="g-serie"></div>
+<p class="fuente">Fuente: Ministerio del Interior; 2026, escrutinio provisional publicado por elDiario.es; INE 2024 para el tipo de barrio</p>
 <p class="nota">Margen de la izquierda (izquierda menos derecha y centro, en puntos sobre voto válido) por tipo de barrio, solo secciones con límites estables.</p>
 <ul class="claves">
   <li><b>La tendencia viene de lejos.</b> Los barrios obreros fueron los de más ventaja de izquierda desde 2015, pero el margen cae desde 2019: +8,5 en abril de 2019, +3 en 2023 y <b>−8 / −11 en 2026</b>.</li>
@@ -177,10 +200,12 @@
 </section>
 
 <section id="cinturon">
-<h2><span class="num">5</span>El cinturón azulejero, la zona que más gira</h2>
+<p class="ante">5 // Cinturón azulejero</p>
+<h2>El cinturón azulejero, la zona que más gira</h2>
 <p class="entradilla">Municipios a 30 km o menos de Castelló con un 20 % o más de sus ocupados en la industria (INE, Censo 2024; la media provincial es el 18,4 %): 27 municipios y 113.000 electores. Los grandes son Vila-real, Almassora, Onda y l'Alcora. El INE no separa la cerámica, pero los municipios más industriales son justamente los del clúster.</p>
 <div class="grafico" id="g-zonas"></div>
-<div class="tabla-scroll"><table class="datos">
+<p class="fuente">Fuente: Ministerio del Interior; 2026, escrutinio provisional publicado por elDiario.es; INE, Censo anual 2024. En puntos sobre voto válido</p>
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Zona</th><th>Vox 2026</th><th>Subida de Vox</th><th>Cambio PSOE</th><th>Margen 2023 → 2026</th><th>Subida de participación</th></tr></thead>
 <tbody>
 <tr class="resalta"><td>Cinturón azulejero</td><td>22,0 %</td><td>+5,0</td><td>−3,9</td><td>−4,5 → −17,0</td><td>+7,8</td></tr>
@@ -196,10 +221,12 @@
 </section>
 
 <section id="edad">
-<h2><span class="num">6</span>Los barrios jóvenes dejan de ser los más de izquierda</h2>
+<p class="ante">6 // Edad</p>
+<h2>Los barrios jóvenes dejan de ser los más de izquierda</h2>
 <p class="entradilla">Secciones agrupadas en cinco grupos con el mismo censo según la edad media de sus vecinos.</p>
 <div class="grafico" id="g-edad"></div>
-<div class="tabla-scroll"><table class="datos">
+<p class="fuente">Fuente: Ministerio del Interior; 2026, escrutinio provisional publicado por elDiario.es; INE, Atlas de Distribución de Renta, 2024. En puntos sobre voto válido</p>
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Barrios según la edad media</th><th>Edad media</th><th>Subida de participación</th><th>Vox 2026</th><th>Subida de Vox</th><th>Margen 2023 → 2026</th></tr></thead>
 <tbody>
 <tr><td>1 Más jóvenes</td><td>39,1</td><td>+9,0</td><td>23,3 %</td><td>+5,0</td><td>−1,1 → −14,8</td></tr>
@@ -216,9 +243,10 @@
 </section>
 
 <section id="factores">
-<h2><span class="num">7</span>Qué se asocia con las diferencias entre barrios, y qué no</h2>
+<p class="ante">7 // Qué se asocia con las diferencias entre barrios, y qué no</p>
+<h2>La subida de Vox va con los estudios básicos, no con la inmigración</h2>
 <p class="entradilla">Un solo modelo con todos los indicadores, que compara cada barrio con los de su misma ciudad (289 secciones de 16 municipios). Cifras en puntos por cada desviación típica del indicador.</p>
-<div class="tabla-scroll ancha"><table class="datos">
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Indicador</th><th>Subida de Vox</th><th>Derecha (% del censo)</th><th>Subida de la participación</th><th>Cambio PSOE</th></tr></thead>
 <tbody>
 <tr><td>% con estudios básicos</td><td class="r">+1,30 robusto</td><td class="x">+0,69 no se sostiene</td><td class="r">+0,97 robusto</td><td>−0,52</td></tr>
@@ -240,9 +268,10 @@
 </section>
 
 <section id="vivienda">
-<h2><span class="num">8</span>La vivienda: no es cuánto sube el alquiler, sino cuánto pesa en el sueldo</h2>
+<p class="ante">8 // Vivienda</p>
+<h2>La vivienda: no es cuánto sube el alquiler, sino cuánto pesa en el sueldo</h2>
 <p class="entradilla">Alquiler por sección censal del Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI, Ministerio de Vivienda), con los contratos declarados en la renta. <b>Esfuerzo</b> = alquiler anual mediano entre la renta media del hogar de la sección. En 2024, la mediana es de 423 € al mes y un esfuerzo del 14,3 %.</p>
-<div class="tabla-scroll"><table class="datos">
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Esfuerzo del alquiler</th><th>Subida de participación</th><th>Derecha (% del censo)</th><th>Cambio PSOE</th><th>Cambio del margen</th></tr></thead>
 <tbody>
 <tr><td>Bajo (9–13 %)</td><td>+6,0</td><td>+6,9</td><td>−2,8</td><td>−9,8</td></tr>
@@ -258,9 +287,10 @@
 </section>
 
 <section id="inmigracion">
-<h2><span class="num">9</span>La inmigración por origen</h2>
+<p class="ante">9 // La inmigración por origen</p>
+<h2>El origen de la inmigración no se asocia con la subida de Vox</h2>
 <p class="entradilla">El 15,4 % de la población de la provincia es extranjera: un 40 % de Rumanía y un 19 % de Marruecos, seguidos de Colombia, Italia, Argelia y Venezuela (INE, Padrón 2022, por municipio; no hay datos de origen por sección).</p>
-<div class="tabla-scroll ancha"><table class="datos">
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Municipios según el origen predominante de su inmigración</th><th>Vox 2026</th><th>Cambio PP</th><th>Cambio PSOE</th><th>Giro a la derecha</th></tr></thead>
 <tbody>
 <tr><td>Rumanía y Bulgaria (Castelló, Vila-real, Burriana, Vinaròs…)</td><td>20,4 %</td><td>−0,9</td><td>−3,1</td><td>11,5</td></tr>
@@ -279,10 +309,12 @@
 <header class="bloque" id="bloque-3"><span class="bloque-num">Bloque 3</span><span class="bloque-tit">Quién y por qué</span></header>
 
 <section id="trasvases">
-<h2><span class="num">10</span>De dónde salen los votos de Vox</h2>
+<p class="ante">10 // De dónde salen los votos de Vox</p>
+<h2>En los barrios obreros, Vox crece sobre todo con quien no votaba</h2>
 <p class="entradilla">Trasvases estimados 2023 → 2026 en los barrios obreros, en votos por cada 100 electores, con su intervalo al 90 %. Se estiman por inferencia ecológica (regresión de Goodman con restricciones y bootstrap), teniendo en cuenta que el censo cambia: hay electores nuevos (jóvenes que cumplen 18, recién llegados) y salidas.</p>
 <div class="grafico" id="g-trasvases"></div>
-<div class="tabla-scroll"><table class="datos">
+<p class="fuente">Fuente: estimación propia con datos del Ministerio del Interior y elDiario.es. Las líneas marcan el intervalo al 90 %</p>
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Votos que gana Vox, por cada 100 electores</th><th>Desde la abstención</th><th>Desde el PP</th><th>Desde el PSOE</th><th>Electores nuevos</th></tr></thead>
 <tbody>
 <tr class="resalta"><td>Barrios obreros</td><td>3,4 [2,7–4,3]</td><td>1,9 [1,2–2,7]</td><td>0,4 [0–1,2]</td><td>0,5 [0,3–0,8]</td></tr>
@@ -298,9 +330,10 @@
 </section>
 
 <section id="encuesta">
-<h2><span class="num">11</span>Lo que dice la encuesta</h2>
+<p class="ante">11 // Lo que dice la encuesta</p>
+<h2>La encuesta coincide en casi todo y discrepa en un punto</h2>
 <p class="entradilla">Encuesta preelectoral II de 40dB para El País y la SER (18–20 de noviembre, 7.500 entrevistas en toda España). Es nacional, online y de intención de voto: sirve de apoyo, no de prueba.</p>
-<div class="tabla-scroll ancha"><table class="datos">
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th class="izq">Lo que se ve por barrios</th><th class="izq">Lo que dice la encuesta</th></tr></thead>
 <tbody>
 <tr><td class="izq">La abstención obrera que se moviliza va a Vox</td><td class="izq">Abstencionistas de 2023 de clase baja: Vox 14,8 %, PP 8,7 %, PSOE 7,5 %. Entre los de clase alta, el primero es el PP (23,8 %)</td></tr>
@@ -312,6 +345,7 @@
 
 <h3>Por qué se vota a Vox</h3>
 <div class="grafico" id="g-razones"></div>
+<p class="fuente">Fuente: 40dB para El País y la SER, preelectoral II, 18–20 de noviembre de 2026, toda España</p>
 <p class="nota">Votantes de Vox en la encuesta (351 entrevistas), varias respuestas posibles. En la clase baja, «el menos malo» casi no aparece (1,8 %): es un voto convencido, no de resignación.</p>
 
 <h3>Una discrepancia que hay que tener presente</h3>
@@ -319,18 +353,19 @@
 </section>
 
 <section id="abstencion">
-<h2><span class="num">12</span>La gente que no vota y lo que le preocupa</h2>
+<p class="ante">12 // La gente que no vota y lo que le preocupa</p>
+<h2>Casi 1 de cada 4 electores sigue sin votar en los barrios obreros precarios</h2>
 <p class="entradilla">En los barrios obreros precarios la abstención bajó del 32,7 % al 23,8 % del censo, pero sigue sin votar casi 1 de cada 4 electores, frente a 1 de cada 6 en los acomodados.</p>
-<div class="cifras">
-  <div class="cifra"><b>25,7 %</b><span>PSOE, sobre el censo, en los barrios obreros precarios</span></div>
-  <div class="cifra"><b>23,8 %</b><span>abstención: sería la segunda fuerza, casi empatada con el PSOE</span></div>
-  <div class="cifra"><b>21,9 %</b><span>PP, sobre el censo</span></div>
-  <div class="cifra"><b>16,3 %</b><span>Vox, sobre el censo</span></div>
-</div>
+<ul class="cifras">
+  <li><b>25,7 %</b>PSOE, sobre el censo, en los barrios obreros precarios</li>
+  <li class="clave"><b>23,8 %</b>abstención: sería la segunda fuerza, casi empatada con el PSOE</li>
+  <li><b>21,9 %</b>PP, sobre el censo</li>
+  <li><b>16,3 %</b>Vox, sobre el censo</li>
+</ul>
 <p>Los jóvenes son los que menos votan: según la encuesta, solo el 60 % de los de 18 a 24 años está seguro de hacerlo, frente al 87 % de los mayores de 65.</p>
 
 <h3>Qué temas pesan</h3>
-<div class="tabla-scroll"><table class="datos">
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>¿Qué está en juego? (hasta dos respuestas)</th><th>Vivienda</th><th>Inmigración</th><th>Economía y empleo</th><th>Pensiones y servicios públicos</th></tr></thead>
 <tbody>
 <tr><td>Clase media baja y baja</td><td><b>33,7 %</b></td><td>25,8 %</td><td>23,8 %</td><td>25,6 %</td></tr>
@@ -345,7 +380,7 @@
 </ul>
 
 <h3>Dónde están los barrios obreros</h3>
-<div class="tabla-scroll ancha"><table class="datos">
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th>Municipio</th><th>Secciones obreras</th><th>Electores</th><th>Abstención 2026</th><th>Vox 2026</th><th>Subida de Vox</th><th>Cambio del margen</th></tr></thead>
 <tbody>
 <tr><td>Castelló de la Plana</td><td>29</td><td>30.712</td><td>25,2 %</td><td>21,0 %</td><td>+4,6</td><td>−13,6</td></tr>
@@ -364,6 +399,7 @@
 <header class="bloque" id="bloque-anexo"><span class="bloque-num">Anexo</span><span class="bloque-tit">Método y límites</span></header>
 
 <section id="metodo">
+<p class="ante">Método</p>
 <h2>Fuentes, método y pruebas</h2>
 <ul>
   <li><b>Resultados:</b> Ministerio del Interior para 2008–2023, por mesa. Para 2026, el escrutinio provisional al 100 % que publicó elDiario.es por municipio y sección, a la espera del fichero oficial. Está validado: sus datos de 2023 coinciden voto a voto con los del Ministerio en las 444 secciones, y en 2026 la suma de las secciones da el resultado de cada municipio.</li>
@@ -372,7 +408,7 @@
   <li><b>Métodos:</b> tipología de barrios por reglas con percentiles; cambios medidos sobre el censo; regresiones que comparan barrios de la misma ciudad (efectos fijos de municipio); inferencia ecológica con bootstrap.</li>
 </ul>
 <h3>Pruebas de robustez</h3>
-<div class="tabla-scroll ancha"><table class="datos">
+<div class="tabla-scroll" tabindex="0"><table>
 <thead><tr><th class="izq">Prueba</th><th class="izq">Qué comprueba</th><th class="izq">Resultado</th></tr></thead>
 <tbody>
 <tr><td class="izq">Trasvases con electores nuevos y salidas del censo</td><td class="izq">Que los votantes primerizos no se confundan con abstencionistas</td><td class="izq">Abstención → Vox en barrios obreros: 3,4 [2,7–4,3]. <span class="ok">Se sostiene</span></td></tr>
@@ -394,7 +430,8 @@
 </section>
 
 <section id="conclusiones">
-<h2>Conclusiones</h2>
+<p class="ante">Conclusiones</p>
+<h2>La derecha ganó movilizando a quien no votaba</h2>
 <ul class="conclusiones">
   <li><b>En Castellón no ganó la derecha porque la izquierda perdiera a los suyos</b>, sino porque movilizó a quien no votaba. El voto de izquierda aguantó casi entero en número.</li>
   <li><b>Esa movilización salió de los barrios obreros</b>, sobre todo de los jóvenes y de los del cinturón azulejero, y fue a parar a Vox y, en menor medida, al PP.</li>
@@ -404,18 +441,18 @@
 </ul>
 </section>
 
+</main>
 <footer>
+  <div class="firma"><a href="https://poloi.substack.com/">poloi.substack.com</a><a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky <b>@poloi</b></a><a href="https://x.com/polo__i">X <b>@polo__i</b></a></div>
   <div class="autor">Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · <a href="https://github.com/Poloigithub/atlas-electoral-castellon">código y datos</a></div>
   <p>Resultados por sección de todas las elecciones desde 1979 en el <a href="../">atlas electoral de Castelló</a>.</p>
 </footer>
-</main>
 
-<script src="datos.js"></script>
-<script src="graficos.js"></script>
+<script src="datos.js?v=2"></script>
+<script src="graficos.js?v=2"></script>
 <script>
 (function () {
-  const n = (v, d = 1) => G.num(v, d);
-  const s = (v, d = 1) => (v > 0 ? "+" : v < 0 ? "−" : "") + G.num(Math.abs(v), d);
+  const n = P.num, s = P.signo, pc = (v, d = 1) => n(v, d) + " %", $ = (id) => document.getElementById(id);
   const nombre = (t) => t.includes("/") ? t.split("/").pop() : t;
   const pulsar = (cont, fn) => cont.addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
@@ -423,108 +460,112 @@
     fn(b.dataset.v);
   });
 
-  // 1. mapa municipal
+  // claro y oscuro
+  const raiz = document.documentElement, medio = matchMedia("(prefers-color-scheme: dark)");
+  const oscuro = () => raiz.dataset.theme ? raiz.dataset.theme === "dark" : medio.matches;
+  const rotulo = () => { $("tema").textContent = oscuro() ? "Ver en claro" : "Ver en oscuro"; };
+  $("tema").onclick = () => { raiz.dataset.theme = oscuro() ? "light" : "dark"; try { localStorage.setItem("tema", raiz.dataset.theme); } catch (e) {} rotulo(); };
+  medio.addEventListener("change", rotulo); rotulo();
+
+  // 1. mapa municipal: terracota para el voto a la derecha, azul para la participación
   const VARM = {
-    giro: { f: (m) => m.m23 - m.m26, fmt: (v) => n(v) + " puntos", leg: (v) => n(v, 0) },
-    vox: { f: (m) => m.v26, fmt: (v) => n(v) + " %", leg: (v) => n(v, 0) },
-    dvox: { f: (m) => m.v26 - m.v23, fmt: (v) => s(v) + " puntos", leg: (v) => n(v, 0) },
-    dpart: { f: (m) => m.p26 - m.p23, fmt: (v) => s(v) + " puntos", leg: (v) => n(v, 0) },
+    giro: { f: (m) => m.m23 - m.m26, pal: "ter", bajo: "no gira a la derecha", etq: "Giro a la derecha", fmt: (v) => s(v) + " puntos" },
+    vox: { f: (m) => m.v26, pal: "ter", etq: "Vox 2026", fmt: (v) => pc(v) },
+    dvox: { f: (m) => m.v26 - m.v23, pal: "ter", bajo: "no sube", etq: "Subida de Vox", fmt: (v) => s(v) + " puntos" },
+    dpart: { f: (m) => m.p26 - m.p23, pal: "azu", bajo: "no sube", etq: "Subida de la participación", fmt: (v) => s(v) + " puntos" },
   };
   let varM = "giro";
-  const pintaMun = () => {
-    const V = VARM[varM], val = {};
-    for (const c in D.municipios) {
-      const m = D.municipios[c];
-      val[c] = { v: V.f(m), nombre: nombre(m.n),
-        extra: `Margen izquierda: ${s(m.m23)} → <b>${s(m.m26)}</b><br>Vox: ${n(m.v23)} → <b>${n(m.v26)} %</b><br>Participación: ${n(m.p23)} → <b>${n(m.p26)} %</b><br>${m.censo.toLocaleString("es-ES")} electores` };
-    }
-    G.mapa("g-mun", D.geoMun, val, { foral: false, canarias: false, fmt: V.fmt, fmtLeg: V.leg, etqSinDato: "sin dato" });
-  };
-  pulsar(document.getElementById("b-mun"), (v) => { varM = v; pintaMun(); });
-  G.registrar(pintaMun);
+  const M = D.municipios, codM = Object.keys(D.geoMun).filter((c) => M[c]);
+  const pintaMun = P.figura("g-mun", P.mapa("g-mun", () => {
+    const V = VARM[varM];
+    return { geo: D.geoMun, codigos: codM, vb: [0, 0, D.mapa.ancho, D.mapa.alto], paleta: V.pal, bajo: V.bajo, fmt: (v) => n(v),
+      valor: (c) => V.f(M[c]), escala: codM.map((c) => V.f(M[c])), etiqueta: `Mapa de los municipios de Castellón: ${V.etq}`,
+      tip: (c) => { const m = M[c]; return `<b>${nombre(m.n)}</b><br>${V.etq}: <b>${V.fmt(V.f(m))}</b><br>Margen izquierda: ${s(m.m23)} → <b>${s(m.m26)}</b><br>Vox: ${n(m.v23)} → <b>${pc(m.v26)}</b><br>Participación: ${n(m.p23)} → <b>${pc(m.p26)}</b><br>${n(m.censo, 0)} electores`; } };
+  }), () => [["Municipio", "Electores", "Giro a la derecha", "Margen 2026", "Vox 2026", "Subida de Vox", "Participación 2026", "Subida de la participación"],
+    codM.slice().sort((a, b) => VARM[varM].f(M[b]) - VARM[varM].f(M[a])).map((c) => { const m = M[c];
+      return [nombre(m.n), n(m.censo, 0), s(VARM.giro.f(m)), s(m.m26), pc(m.v26), s(VARM.dvox.f(m)), pc(m.p26), s(VARM.dpart.f(m))]; })]);
+  pulsar($("b-mun"), (v) => { varM = v; pintaMun(); });
 
   // 2. generales: cambio de participación y de margen
-  const etqG = (g) => g.anyo === 2019 ? (g.mes === 4 ? "2019-A" : "2019-N") : String(g.anyo);
-  G.registrar(() => G.dispersion("g-generales", D.generales.filter((g) => g.dpart != null).map((g) => ({
-    x: g.dpart, y: g.dmargen, etq: etqG(g), grupo: g.anyo === 2026 ? 1 : 0,
-    tip: `<b>Generales ${etqG(g)}</b><br>Participación: ${n(g.part)} % (${s(g.dpart)})<br>Margen de la izquierda: ${s(g.margen)} (${s(g.dmargen)})<br>Más votado: ${g.ganador}` })),
-    { ejeX: "cambio de la participación (puntos)", ejeY: "cambio del margen de la izquierda", alto: 360 }));
+  const etqG = (g) => g.anyo === 2019 ? (g.mes === 4 ? "abr. 2019" : "nov. 2019") : String(g.anyo);
+  const GEN = D.generales.filter((g) => g.dpart != null);
+  P.figura("g-generales", P.dispersion(GEN.map((g) => ({ x: g.dpart, y: g.dmargen, etq: etqG(g), resalta: g.anyo === 2026,
+    tip: `<b>Generales ${etqG(g)}</b><br>Participación: ${pc(g.part)} (${s(g.dpart)})<br>Margen de la izquierda: ${s(g.margen)} (${s(g.dmargen)})<br>Más votado: ${g.ganador}` })),
+    { x: [-10, 10, 5], y: [-20, 20, 10], ejeX: "cambio de la participación (puntos) →", ejeY: "↑ cambio del margen de la izquierda (puntos)",
+      etiqueta: "Dispersión de las generales desde 1982: en 1993 y 2026 sube la participación y el voto va a la derecha" }),
+    () => [["Generales", "Participación", "Cambio", "Margen de la izquierda", "Cambio", "Más votado"],
+      D.generales.map((g) => [etqG(g), pc(g.part), g.dpart == null ? "—" : s(g.dpart), s(g.margen), g.dmargen == null ? "—" : s(g.dmargen), g.ganador])]);
 
   // 3. mapa por barrios
   const TIPOS = {
-    "Obrera precaria con inmigración": { color: "#c4501f", etq: "Obrera precaria con inmigración" },
-    "Obrera asalariada (industrial)": { color: "#f0954f", etq: "Obrera asalariada (industrial)" },
-    "Clase media asalariada": { color: "#1baf7a", etq: "Clase media asalariada" },
-    "Acomodada": { color: "#2a78d6", etq: "Acomodada" },
-    "Pensionista envejecida": { color: "#6a4ce2", etq: "Pensionista envejecida" },
-    "Residencial nueva de costa": { color: "#0f8fa3", etq: "Residencial nueva de costa" },
-    "Mixta / rural": { color: "#b4b1a8", etq: "Mixta / rural" },
+    "Obrera precaria con inmigración": { color: "var(--b-prec)", etq: "Obrera precaria con inmigración" },
+    "Obrera asalariada (industrial)": { color: "var(--b-asal)", etq: "Obrera asalariada (industrial)" },
+    "Clase media asalariada": { color: "var(--b-media)", etq: "Clase media asalariada" },
+    "Acomodada": { color: "var(--b-acom)", etq: "Acomodada" },
+    "Pensionista envejecida": { color: "var(--b-pens)", etq: "Pensionista envejecida" },
+    "Residencial nueva de costa": { color: "var(--b-costa)", etq: "Residencial nueva de costa" },
+    "Mixta / rural": { color: "var(--b-mixta)", etq: "Mixta / rural" },
   };
-  const VARS = {
-    dv: { fmt: (v) => s(v) + " puntos", leg: (v) => n(v, 1) },
-    dp: { fmt: (v) => s(v) + " puntos", leg: (v) => n(v, 1) },
-    ab: { fmt: (v) => n(v) + " % del censo", leg: (v) => n(v, 0) },
-  };
+  const VARS = { dv: { pal: "ter", bajo: "no sube", etq: "subida de Vox" }, dp: { pal: "azu", bajo: "no sube", etq: "subida de la participación" }, ab: { pal: "azu", etq: "abstención en 2026" } };
+  const S = D.secciones, ENC = Object.fromEntries(D.encuadres.map((e) => [e.c, e]));
   let ciudad = "040", varS = "t";
-  const bc = document.getElementById("b-ciudad");
-  const ENC = Object.fromEntries(D.encuadres.map((e) => [e.c, e]));
-  bc.innerHTML = D.encuadres.map((e) => `<button type="button" data-v="${e.c}" aria-pressed="${e.c === ciudad}">${e.n}</button>`).join("");
-  const pintaCiudad = () => {
-    const val = {};
-    for (const u in D.secciones) {
-      if (u.slice(0, 3) !== ciudad) continue;
-      const x = D.secciones[u];
-      val[u] = { v: varS === "t" ? x.t : x[varS], nombre: `Sección ${u.slice(3, 5)}-${u.slice(5)}`,
-        extra: `${varS === "t" ? "" : x.t + "<br>"}Vox 2026: <b>${n(x.v)} %</b> (${s(x.dv)})<br>Participación: ${s(x.dp)} puntos<br>Abstención 2026: ${n(x.ab)} %<br>Margen de la izquierda: ${s(x.dm)} puntos` };
-    }
+  $("b-ciudad").innerHTML = D.encuadres.map((e) => `<button type="button" data-v="${e.c}" aria-pressed="${e.c === ciudad}">${e.n}</button>`).join("");
+  const seccion = (u) => `${u.slice(3, 5)}-${u.slice(5)}`, deCiudad = () => Object.keys(S).filter((u) => u.slice(0, 3) === ciudad).sort();
+  const pintaCiudad = P.figura("g-ciudad", P.mapa("g-ciudad", () => {
+    const V = VARS[varS];
     // las escalas numéricas usan todas las secciones de la provincia, para poder comparar ciudades
-    const o = { vb: ENC[ciudad].vb, filtro: (c) => c.slice(0, 3) === ciudad, foral: false, borde: 0.8 };
-    if (varS === "t") Object.assign(o, { categorias: TIPOS, fmt: (v) => v });
-    else Object.assign(o, { escala: Object.values(D.secciones).map((x) => x[varS]), fmt: VARS[varS].fmt, fmtLeg: VARS[varS].leg });
-    G.mapa("g-ciudad", D.geoSec, val, o);
-  };
-  pulsar(bc, (v) => { ciudad = v; pintaCiudad(); });
-  pulsar(document.getElementById("b-var"), (v) => { varS = v; pintaCiudad(); });
-  G.registrar(pintaCiudad);
+    return { geo: D.geoSec, codigos: deCiudad(), vb: ENC[ciudad].vb, valor: (u) => S[u][varS], fmt: (v) => n(v),
+      etiqueta: `Mapa por secciones de ${ENC[ciudad].n}: ${V ? V.etq : "tipo de barrio"}`,
+      ...(V ? { paleta: V.pal, bajo: V.bajo, escala: Object.values(S).map((x) => x[varS]) } : { categorias: TIPOS }),
+      tip: (u) => { const x = S[u]; return `<b>Sección ${seccion(u)}</b><br>${x.t}<br>Vox 2026: <b>${pc(x.v)}</b> (${s(x.dv)})<br>Participación: ${s(x.dp)} puntos<br>Abstención 2026: ${pc(x.ab)}<br>Margen de la izquierda: ${s(x.dm)} puntos`; } };
+  }), () => [["Sección", "Tipo de barrio", "Vox 2026", "Subida de Vox", "Subida de la participación", "Abstención 2026", "Cambio del margen"],
+    deCiudad().map((u) => { const x = S[u]; return [seccion(u), x.t, pc(x.v), s(x.dv), s(x.dp), pc(x.ab), s(x.dm)]; })]);
+  pulsar($("b-ciudad"), (v) => { ciudad = v; pintaCiudad(); });
+  pulsar($("b-var"), (v) => { varS = v; pintaCiudad(); });
 
-  // 4. descomposición sobre el censo
+  // 4. descomposición sobre el censo (la tabla va debajo)
   const DESC = [["Obrera precaria con inmigración", 0.1, 8.2, 8.9], ["Obrera asalariada (industrial)", -1.9, 8.9, 7.9],
     ["Clase media asalariada", -2.0, 9.1, 7.9], ["Residencial nueva de costa", 0.0, 8.2, 8.8], ["Acomodada", -1.9, 7.4, 6.2],
     ["Mixta / rural", -0.4, 5.8, 6.1], ["Pensionista envejecida", -1.6, 5.4, 4.4]];
-  G.registrar(() => G.pares("g-descomp", DESC.map(([t, a, b, p]) => ({ etq: t, a, b, resalta: t.startsWith("Obrera"),
+  P.figura("g-descomp", P.pares(DESC.map(([t, a, b, p]) => ({ etq: t, a, b, resalta: t.startsWith("Obrera"),
     tip: `<b>${t}</b><br>Participación: ${s(p)} puntos<br>Izquierda: <b>${s(a)}</b> puntos del censo<br>Derecha y centro: <b>${s(b)}</b> puntos del censo` })),
-    { nombres: ["Izquierda", "Derecha y centro"], margen: 220, min: -3, max: 10, ref: 0, ejeX: "votos ganados o perdidos por cada 100 electores, 2023 → 2026" }));
+    { nombres: ["Izquierda", "Derecha y centro"], colores: ["var(--d1)", "var(--d2)"], margen: 270, min: -4, max: 10, paso: 2,
+      etiqueta: "Votos ganados o perdidos por cada 100 electores entre 2023 y 2026, por tipo de barrio" }));
 
-  // 5. serie por tipo de barrio
+  // 5 y 6. series 2008-2026
   const xE = (e) => +e.slice(4, 8) + (+e.slice(8, 10) - 1) / 12;
-  const fmtE = (x) => Math.abs(x - 2019.83) < 0.05 ? "2019-N" : Math.abs(x - 2019.25) < 0.05 ? "2019-A" : String(Math.floor(x));
-  const SER = [["Obrera precaria con inmigración", 1], ["Obrera asalariada (industrial)", 4], ["Clase media asalariada", 2], ["Acomodada", 0], ["TOTAL", 7]];
-  G.registrar(() => G.lineas("g-serie", SER.map(([t, c]) => ({ nombre: t === "TOTAL" ? "Total provincia" : t, color: c,
-    puntos: D.porTipo[t].map((r) => [xE(r.e), r.margen]) })),
-    { ymin: -28, ymax: 14, fmt: (v) => s(v, 0), fmtTip: (v) => s(v), fmtX: fmtE, xticks: [2008, 2011, 2015, 2019.25, 2023, 2026], alto: 320 }));
+  const fmtE = (x) => Math.abs(x - 2019.83) < 0.05 ? "nov. 2019" : Math.abs(x - 2019.25) < 0.05 ? "abr. 2019" : String(Math.floor(x));
+  const EJE = { fmtX: fmtE, xticks: ["gen-200803", "gen-201111", "gen-201512", "gen-201904", "gen-202307", "gen-202611"].map(xE), xticksMovil: ["gen-200803", "gen-201512", "gen-202307"].map(xE) };
+  const tablaSerie = (cab, ser) => () => [[cab, ...ser[0].puntos.map((p) => fmtE(p[0]))], ser.map((e) => [e.nombre, ...e.puntos.map((p) => s(p[1]))])];
+  const puntos = (xs) => xs.map((r) => [xE(r.e), r.margen]);
+  const SER = [["Obrera precaria con inmigración", "var(--b-prec)"], ["Obrera asalariada (industrial)", "var(--b-asal)"], ["Clase media asalariada", "var(--b-media)"],
+    ["Acomodada", "var(--b-acom)"], ["TOTAL", "var(--soft)"]].map(([t, color]) => ({ nombre: t === "TOTAL" ? "Total provincia" : t, color, trazo: t === "TOTAL", puntos: puntos(D.porTipo[t]) }));
+  P.figura("g-serie", P.lineas(SER, { ...EJE, ymin: -30, ymax: 10, paso: 10, etiqueta: "Margen de la izquierda por tipo de barrio, 2008 a 2026: en 2026 es negativo en todos" }), tablaSerie("Tipo de barrio", SER));
+  const ZON = [["Cinturón azulejero", "var(--d1)"], ["Castelló de la Plana", "var(--d2)"], ["Resto de la Plana y litoral", "var(--d3)"], ["Interior", "var(--d4)"]]
+    .map(([z, color]) => ({ nombre: z, color, puntos: puntos(D.zonas[z]) }));
+  P.figura("g-zonas", P.lineas(ZON, { ...EJE, ymin: -25, ymax: 5, paso: 5, etiqueta: "Margen de la izquierda por zona, 2008 a 2026: el cinturón azulejero acaba siendo la zona más de derecha" }), tablaSerie("Zona", ZON));
 
-  // 6. zonas
-  const ZON = [["Cinturón azulejero", 1], ["Castelló de la Plana", 0], ["Resto de la Plana y litoral", 2], ["Interior", 7]];
-  G.registrar(() => G.lineas("g-zonas", ZON.map(([z, c]) => ({ nombre: z, color: c, puntos: D.zonas[z].map((r) => [xE(r.e), r.margen]) })),
-    { ymin: -22, ymax: 6, fmt: (v) => s(v, 0), fmtTip: (v) => s(v), fmtX: fmtE, xticks: [2008, 2011, 2015, 2019.25, 2023, 2026], alto: 300 }));
-
-  // 7. edad
+  // 7. edad (la tabla va debajo)
   const EDAD = [["1 Más jóvenes (39 años)", -1.1, -14.8], ["2 (42 años)", -0.4, -12.9], ["3 (44 años)", -4.0, -15.6], ["4 (45 años)", -3.4, -12.1], ["5 Más envejecidos (48 años)", -8.7, -16.6]];
-  G.registrar(() => G.pares("g-edad", EDAD.map(([t, a, b]) => ({ etq: t, a, b,
-    tip: `<b>Barrios ${t}</b><br>Margen de la izquierda 2023: <b>${s(a)}</b><br>2026: <b>${s(b)}</b>` })),
-    { nombres: ["Margen 2023", "Margen 2026"], margen: 200, min: -18, max: 2, ref: 0, ejeX: "margen de la izquierda (puntos)" }));
+  P.figura("g-edad", P.pares(EDAD.map(([t, a, b]) => ({ etq: t, a, b, tip: `<b>Barrios ${t}</b><br>Margen de la izquierda 2023: <b>${s(a)}</b><br>2026: <b>${s(b)}</b>` })),
+    { nombres: ["Margen 2023", "Margen 2026"], colores: ["var(--soft)", "var(--d1)"], margen: 270, min: -20, max: 0, paso: 5, etiqueta: "Margen de la izquierda en 2023 y 2026 según la edad media del barrio" }));
 
   // 10. trasvases
   const TR = [["Desde la abstención", 3.37, 2.72, 4.31], ["Desde el PP", 1.90, 1.15, 2.71], ["Electores nuevos", 0.52, 0.26, 0.81],
     ["Desde el PSOE", 0.39, 0, 1.2], ["Desde otros, blanco y nulo", 0.34, 0.18, 0.55], ["Desde Sumar", 0.14, 0, 0.88]];
-  G.registrar(() => G.barras("g-trasvases", TR.map(([t, v, a, b], i) => ({ etq: t, v, resalta: i === 0,
-    tip: `<b>${t} a Vox</b><br>${n(v, 2)} votos por cada 100 electores<br>Intervalo al 90 %: ${n(a, 1)}–${n(b, 1)}` })),
-    { fmt: (v) => n(v, 1), margen: 200 }));
+  P.figura("g-trasvases", P.barras(TR.map(([t, v, a, b]) => ({ etq: t, v, ic: [a, b],
+    tip: `<b>${t} a Vox</b><br>${n(v, 2)} votos por cada 100 electores<br>Intervalo al 90 %: ${n(a)}–${n(b)}` })),
+    { fmt: (v) => n(v), margen: 210, etiqueta: "Votos que gana Vox en los barrios obreros por cada 100 electores, según su origen" }),
+    () => [["Origen del voto a Vox", "Por cada 100 electores", "Intervalo al 90 %"], TR.map(([t, v, a, b]) => [t, n(v, 2), `${n(a, 2)}–${n(b, 2)}`])]);
 
   // 11. razones del voto a Vox
   const RZ = [["Sus propuestas", 51.0], ["Echar a Sánchez", 40.2], ["Más peso de Vox en el Gobierno", 31.0], ["El PP es una derecha cobarde", 18.3],
     ["Le gusta su líder", 14.9], ["El menos malo", 5.1], ["Siempre le vota", 4.4]];
-  G.registrar(() => G.barras("g-razones", RZ.map(([t, v]) => ({ etq: t, v })), { fmt: (v) => n(v) + " %", margen: 230 }));
+  P.figura("g-razones", P.barras(RZ.map(([t, v]) => ({ etq: t, v })), { fmt: (v) => pc(v), margen: 250, etiqueta: "Razones para votar a Vox, en porcentaje de sus votantes" }),
+    () => [["Razón", "% de votantes de Vox"], RZ.map(([t, v]) => [t, pc(v)])]);
+
+  // al entrar con un ancla, volver a situarla cuando ya están pintados los gráficos
+  addEventListener("load", () => { const t = location.hash.length > 1 && $(location.hash.slice(1)); if (t) setTimeout(() => t.scrollIntoView({ behavior: "instant" }), 80); });
 })();
 </script>
 </body>
